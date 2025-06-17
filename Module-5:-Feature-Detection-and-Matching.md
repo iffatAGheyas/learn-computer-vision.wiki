@@ -63,5 +63,5 @@ Click the following links to learn more about [SIFT](SIFT), [SURF](SURF), and [O
 ![image](https://github.com/user-attachments/assets/082ce0e5-38c2-4c08-864e-721dd022e568)
 
 ![image](https://github.com/user-attachments/assets/8b8f383a-0499-45f9-bdfa-ff8271ad5fb4)
-![image](https://github.com/user-attachments/assets/8b8f383a-0499-45f9-bdfa-ff8271ad5fb4)
+
 pppppppppppppppppp
