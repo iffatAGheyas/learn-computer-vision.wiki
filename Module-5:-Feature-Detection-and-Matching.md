@@ -36,4 +36,5 @@
 
 ![image](https://github.com/user-attachments/assets/7074db4e-d67a-4f6d-8034-389f963aa284)
 ![image](https://github.com/user-attachments/assets/2edbdd9a-fb8c-4f6d-bd56-c3f5737894e2)
-ddddddddddddddddddddddddddddddddddddd
+
+Click the following links to learn more about [SIFT](SIFT), [SURF](SURF), and [ORB](ORB).
