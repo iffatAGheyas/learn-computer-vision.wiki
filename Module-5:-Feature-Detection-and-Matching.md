@@ -83,12 +83,3 @@ Click the following links to learn more about [SIFT](SIFT), [SURF](SURF), and [O
 ![image](https://github.com/user-attachments/assets/97d38409-9f81-4cb8-b5a7-614ffc25e3b6)
 ![image](https://github.com/user-attachments/assets/39310db9-8dc1-4fb7-ba8b-a393922ac27f)
 pppppppppppppppppppppppppp
-![image](https://github.com/user-attachments/assets/4e8b226d-090d-4dbd-9f76-686ce10cb0da)
-![image](https://github.com/user-attachments/assets/77d2c004-71f3-4d5f-9b84-fbfec78c6d74)
-![image](https://github.com/user-attachments/assets/b5ed0a30-b9b4-42bc-be6d-bdfa0e592c05)
-![image](https://github.com/user-attachments/assets/529b1f14-719c-463d-ae96-6effc135def3)
-![image](https://github.com/user-attachments/assets/bd511fd0-a6c8-42ee-af63-936c706c2056)
-![image](https://github.com/user-attachments/assets/28b4a04b-e93d-4e19-a7a9-ddddd10ae4d9)
-![image](https://github.com/user-attachments/assets/ff695d91-ccaa-4ce7-8c7f-d38f3464c4d0)
-![image](https://github.com/user-attachments/assets/9f021b07-cde4-4f6c-98cf-f6b6498b620f)
-![image](https://github.com/user-attachments/assets/f22c0254-bb70-426d-b95e-a39e8a4951b0)
