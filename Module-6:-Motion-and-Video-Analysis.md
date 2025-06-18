@@ -8,7 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/13a450a7-e1e6-453b-8c94-169d6e168f04)
 nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
-Click the link for more details on the [Lucase-Kande Optical Flow Method](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Lucus-Kande).
+Click the link for more details on the [Lucas-Kande Optical Flow Method](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Lucas-Kande).
 qqqqqqqqqqqqqqqqqqqqqqqqq
 ![image](https://github.com/user-attachments/assets/adfe2cee-7d87-411b-b257-106c9fc16984)
 ![image](https://github.com/user-attachments/assets/6823efab-4343-4b8f-826c-a36f72435e11)
