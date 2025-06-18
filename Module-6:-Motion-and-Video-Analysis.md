@@ -27,5 +27,5 @@ Click the link for more details on the [Lucas-Kande Optical Flow Method](https:/
 ![image](https://github.com/user-attachments/assets/32726561-4df8-4498-9241-d18c894b0a82)
 ![image](https://github.com/user-attachments/assets/21209819-4ba7-4732-9b37-2468731bfb94)
 
-
+For further details on [Farneback Optical Flow](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Farneback-Optical-Flow), click the link.
 
