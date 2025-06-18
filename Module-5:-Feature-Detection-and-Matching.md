@@ -41,3 +41,8 @@ Click the following links to learn more about [SIFT](SIFT), [SURF](SURF), and [O
 
 ![image](https://github.com/user-attachments/assets/2ae6db5a-10a8-48fe-9925-d0f99bf36ede)
 
+![image](https://github.com/user-attachments/assets/0820504c-ccd6-4cdf-91d0-59465518e73d)
+![image](https://github.com/user-attachments/assets/1201e354-54a8-478a-8088-6cbce9222498)
+![image](https://github.com/user-attachments/assets/2860a570-4c1e-4bc2-a90e-1f4560cf9b89)
+![image](https://github.com/user-attachments/assets/dd31f835-fd92-4864-a13c-3e9897e7236f)
+![image](https://github.com/user-attachments/assets/8dd0ebc1-16fe-4fce-a705-f9e6964cb1f1)
