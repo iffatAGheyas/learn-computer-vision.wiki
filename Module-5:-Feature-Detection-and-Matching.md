@@ -56,6 +56,6 @@ Click the following links to learn more about [SIFT](SIFT), [SURF](SURF), and [O
 ![image](https://github.com/user-attachments/assets/985542ab-a638-44eb-ab41-0c1dcacf92c6)
 ![image](https://github.com/user-attachments/assets/9996bac1-0405-4beb-8c26-169aed0ac075)
 
-To learn more about feature matching methods, visit [Brute-Force Matcher (ORB)](#brute-force-matcher-orb) and [FLANN Matcher](https://github.com/iffatAGheyas/learn-computer-vision/wiki/FLANN-Matcher).
+To learn more about feature matching methods, visit [Brute Force Matcher](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Brute-Force-Matcher)  and [FLANN Matcher](https://github.com/iffatAGheyas/learn-computer-vision/wiki/FLANN-Matcher).
 
 
