@@ -39,3 +39,5 @@ For further details on [Farneback Optical Flow](https://github.com/iffatAGheyas/
 
 ![image](https://github.com/user-attachments/assets/a511ea9d-24f9-440f-9311-9bc74274f83a)
 ![image](https://github.com/user-attachments/assets/6f929608-808c-4a81-bfe3-c373f4d950de)
+
+Click the link for more information on the Background Subtraction algorithm.
