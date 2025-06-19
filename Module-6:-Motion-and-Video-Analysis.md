@@ -48,3 +48,4 @@ Click the link for more information on the [Background Subtraction algorithm](ht
 ![image](https://github.com/user-attachments/assets/3aaced66-44a4-4e65-9c73-058649285c4e)
 ![image](https://github.com/user-attachments/assets/4ea63b93-ae68-4d9b-b782-92f951597cba)
 
+![image](https://github.com/user-attachments/assets/10390d49-2941-413e-95ed-60838abf2b3a)
