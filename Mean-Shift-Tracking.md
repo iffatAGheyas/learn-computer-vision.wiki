@@ -24,3 +24,8 @@
 ![image](https://github.com/user-attachments/assets/758ba7ce-031e-47b9-b363-69e39e208df2)
 ### Observation
 ![image](https://github.com/user-attachments/assets/320918b8-6531-4bde-b97f-19ba39dfe601)
+
+![image](https://github.com/user-attachments/assets/0ff04ae9-3269-4f44-9d68-035e45ecdc72)
+![image](https://github.com/user-attachments/assets/50d119f7-cd8a-44d7-98c5-2b72ab365e27)
+![image](https://github.com/user-attachments/assets/9de2ae90-b2d3-403b-affa-56997f3308e8)
+![image](https://github.com/user-attachments/assets/8597da78-da15-4a49-9be6-186765d24c5f)
