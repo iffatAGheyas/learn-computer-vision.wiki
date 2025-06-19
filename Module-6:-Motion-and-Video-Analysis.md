@@ -41,3 +41,7 @@ For further details on [Farneback Optical Flow](https://github.com/iffatAGheyas/
 ![image](https://github.com/user-attachments/assets/6f929608-808c-4a81-bfe3-c373f4d950de)
 
 Click the link for more information on the [Background Subtraction algorithm](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Background-Subtraction-algorithm).
+![image](https://github.com/user-attachments/assets/7dcf9076-1880-429c-bcd8-a2a068c84ddd)
+![image](https://github.com/user-attachments/assets/43165e9c-06dc-428c-ab26-c7e9d4d4a023)
+![image](https://github.com/user-attachments/assets/21802640-3ae6-4e34-9589-ab385a8fa717)
+![image](https://github.com/user-attachments/assets/be1192df-39a6-42cf-b4b0-4c26df45220f)
