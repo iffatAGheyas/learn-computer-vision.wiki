@@ -69,3 +69,9 @@ Click the link for more information on the [Mean-Shift](https://github.com/iffat
 ![image](https://github.com/user-attachments/assets/585b0563-095c-42fe-807d-2b4ccc269802)
 ![image](https://github.com/user-attachments/assets/c5229565-a0c6-49bb-b604-1efd33bbbe48)
 Click the link for more information on the [CamShift](https://github.com/iffatAGheyas/learn-computer-vision/wiki/CamShift)
+
+![image](https://github.com/user-attachments/assets/1e8bb843-9aac-427e-99f4-4f69ff4999d2)
+![image](https://github.com/user-attachments/assets/38ae2610-5619-4db9-8033-933ea63acb4e)
+![image](https://github.com/user-attachments/assets/485668fc-6168-4671-a54a-ef954987063a)
+![image](https://github.com/user-attachments/assets/112d3554-f155-496d-9a9e-71d068651dbe)
+
