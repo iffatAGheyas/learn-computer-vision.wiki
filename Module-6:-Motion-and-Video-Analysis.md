@@ -14,9 +14,6 @@ Click the link for more details on the [Lucas-Kande Optical Flow Method](https:/
 ![image](https://github.com/user-attachments/assets/6823efab-4343-4b8f-826c-a36f72435e11)
 ![image](https://github.com/user-attachments/assets/8ee0095d-ab7f-49f2-9da8-949c2ff2fe9e)
 
-###############################
-
-#####################
 ![image](https://github.com/user-attachments/assets/b873d21a-e829-4559-a162-7b61fae761a4)
 ![image](https://github.com/user-attachments/assets/83cbc0c7-f1b8-4b45-93ed-7ee72323c9d0)
 ![image](https://github.com/user-attachments/assets/fec6e8f5-85eb-4b18-94ef-6f7eaf47c246)
@@ -47,8 +44,7 @@ Click the link for more information on the [Background Subtraction algorithm](ht
 ![image](https://github.com/user-attachments/assets/7dcf9076-1880-429c-bcd8-a2a068c84ddd)
 ![image](https://github.com/user-attachments/assets/43165e9c-06dc-428c-ab26-c7e9d4d4a023)
 ![image](https://github.com/user-attachments/assets/21802640-3ae6-4e34-9589-ab385a8fa717)
-![image](https://github.com/user-attachments/assets/be1192df-39a6-42cf-b4b0-4c26df45220f)
+
 ![image](https://github.com/user-attachments/assets/3aaced66-44a4-4e65-9c73-058649285c4e)
-################################################
 ![image](https://github.com/user-attachments/assets/4ea63b93-ae68-4d9b-b782-92f951597cba)
 
