@@ -65,3 +65,4 @@ Click the link for more information on the [Mean-Shift](https://github.com/iffat
 ![image](https://github.com/user-attachments/assets/964f5518-77d1-4a82-b6c8-a856d7c9a32a)
 ![image](https://github.com/user-attachments/assets/662565e8-28ea-4f24-91e4-6cadff2efdfc)
 
+![image](https://github.com/user-attachments/assets/b77cd8e3-4ebe-40a9-ad12-fdbd6b6c3768)
