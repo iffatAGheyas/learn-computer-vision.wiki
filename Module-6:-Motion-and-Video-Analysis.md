@@ -73,5 +73,5 @@ Click the link for more information on the [CamShift](https://github.com/iffatAG
 ![image](https://github.com/user-attachments/assets/1e8bb843-9aac-427e-99f4-4f69ff4999d2)
 ![image](https://github.com/user-attachments/assets/38ae2610-5619-4db9-8033-933ea63acb4e)
 ![image](https://github.com/user-attachments/assets/485668fc-6168-4671-a54a-ef954987063a)
-![image](https://github.com/user-attachments/assets/112d3554-f155-496d-9a9e-71d068651dbe)
+
 
