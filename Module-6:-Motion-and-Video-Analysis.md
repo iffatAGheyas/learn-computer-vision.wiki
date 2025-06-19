@@ -60,3 +60,8 @@ Click the link for more information on the [Kalman Filter](https://github.com/if
 ![image](https://github.com/user-attachments/assets/b910f1b6-cea5-4942-a76b-f305782877fa)
 
 Click the link for more information on the [Mean-Shift](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Mean-Shift-Tracking)
+
+![image](https://github.com/user-attachments/assets/b1e49693-49b8-40e4-bc05-ad25801251f0)
+![image](https://github.com/user-attachments/assets/964f5518-77d1-4a82-b6c8-a856d7c9a32a)
+![image](https://github.com/user-attachments/assets/662565e8-28ea-4f24-91e4-6cadff2efdfc)
+
