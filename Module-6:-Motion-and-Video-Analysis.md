@@ -57,4 +57,6 @@ Click the link for more information on the [Kalman Filter](https://github.com/if
 ![image](https://github.com/user-attachments/assets/a7c4abf6-f4f4-4c7a-9440-df3dbc4cb69b)
 ![image](https://github.com/user-attachments/assets/21ff4c4f-997e-4739-80f1-53f1f1c0d792)
 ![image](https://github.com/user-attachments/assets/b59cb01e-a5b4-4c41-96e7-e2639c8a7a3d)
-Click the link for more information on the [Mean-Shift]()
+![image](https://github.com/user-attachments/assets/b910f1b6-cea5-4942-a76b-f305782877fa)
+
+Click the link for more information on the [Mean-Shift](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Mean-Shift-Tracking)
