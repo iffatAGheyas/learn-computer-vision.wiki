@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/7e1c1a52-bbba-4e61-832b-01861f8abc1e)
+[Background Subtraction algorithm](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Background-Subtraction-algorithm)![image](https://github.com/user-attachments/assets/7e1c1a52-bbba-4e61-832b-01861f8abc1e)
 ![image](https://github.com/user-attachments/assets/89caa48e-81d3-4f59-b2ed-649aec20f037)
 ![image](https://github.com/user-attachments/assets/1fa45abf-8267-4d68-af05-9d70ff87b8c6)
 ![image](https://github.com/user-attachments/assets/b6761d63-81ce-4b37-96c2-b31260819ff8)
