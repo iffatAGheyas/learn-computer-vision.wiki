@@ -75,6 +75,4 @@ Click the link for more information on the [CamShift](https://github.com/iffatAG
 ![image](https://github.com/user-attachments/assets/485668fc-6168-4671-a54a-ef954987063a)
 Click the link for more information on the [Video Stabilization](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Video-Stabilisation)
 
-<equation>
-h_{t+1}(u) = \sum_{i=1}^n K\bigl(\|\mathbf{x}_i - \mathbf{h}_t\|\bigr)\;\mathbf{x}_i
-</equation>
+
