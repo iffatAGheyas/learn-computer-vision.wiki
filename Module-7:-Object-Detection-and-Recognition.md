@@ -7,7 +7,7 @@ In Module 7, we cover techniques for locating and identifying objects within ima
 ## 📑 Contents
 
 1. [HOG + SVM](https://github.com/iffatAGheyas/learn-computer-vision/wiki/HOG-and-SVM)  
-2. [Viola–Jones Face Detector](#viola–jones-face-detector)  
+2. [Viola–Jones Face Detector](https://github.com/iffatAGheyas/learn-computer-vision/wiki/Viola-Jones-Face-Detector)  
 3. [Deep Learning Methods (YOLO, SSD, Faster R-CNN)](#deep-learning-methods-yolo-ssd-faster-r-cnn)  
 4. [Pretrained Models & Transfer Learning](#pretrained-models--transfer-learning)  
 
